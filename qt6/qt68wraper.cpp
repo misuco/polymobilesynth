@@ -3,7 +3,6 @@
 // SPDX-License-Identifier: GPL-3.0
 
 #include <QtGlobal>
-#ifndef Q_OS_IOS
 
 #include "qt68wraper.h"
 
@@ -646,5 +645,3 @@ void Qt68Wraper::noteOff(int vid)
         }
     }
 }
-
-#endif
